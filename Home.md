@@ -10,4 +10,4 @@ Nothing here yet :(
 [[Feature Requests|FeatureRequests]]
 
 ## Bugs
-We have no bug reporting system yet.
+[GitHub Issue Tracker](/hypha/hmc/issues)
