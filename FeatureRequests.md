@@ -49,6 +49,7 @@
 1. Implement multi-user functionality
     1. Implement credential store and authentication
     1. Implement privilege system
+1. Implement synchronised playback to sync the media transport of multiple hmc's (or other players)
 
 # Issues
 1. Rotten tomato now doesn't always match the right film. 
