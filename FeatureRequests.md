@@ -10,21 +10,26 @@
 1. Recognize media files
     1. Create a database / cache of media
         1. Retain information from web
+        1. Retain media information (duration, size, codec, audio tracks, subtitles etc.)
         1. Retain information on usage:
         1. When it was added to database
-        1. Last update
-        1. Last playback time
+        1. Last update time
+        1. Last playback request time
         1. Last playback position
-        1. When it was added to database
-        1. Last trailer
-        1. Last info
-    1. Obtain information from network in the background
+        1. Database entry creation time
+        1. Last trailer request time and its URL
+        1. Last info request time
+        1. Subtitles and time obtained or found
+        1. Obtain information and subtitles for listed files from network in the background
 1. New or improved functionality
     1. Play whole directory
     1. When operating (e.g. info, trailer, play) on a directory, 
     1. Remember last playback position when user has stopped mid-way
+    1. Automatically obtain subtitles and retain them in a separate location (e.g. /home/username/.hmc/subtitles/vault/Movies/Rocky.Horror.Picture.Show/Sweet.Transvestite.en.srt - and make this OS-agnostic)
 1. Implement (REST?) API
     1. Separate out the console client
+    1. Implement android client
+    1. Implement web client
 
 # Issues
 1. Rotten tomato now doesn't always match the right film. 
