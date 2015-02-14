@@ -30,6 +30,7 @@
     1. Separate out the console client
     1. Implement android client
     1. Implement web client
+1. Implement settings system
 
 # Issues
 1. Rotten tomato now doesn't always match the right film. 
