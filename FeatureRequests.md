@@ -3,13 +3,13 @@
     1. Proper parser
     1. Rich syntax
     1. Richer display
-        1. Display title, year, episode info, duration, rating etc. in listing (make configurable)
+        1. Display title, year, episode info, duration, rating etc. in listing (make configurable) INSTEAD of filename
         1. Order by name, year, duration, ratings, ...
         1. When a directory only includes one media file (or one media file and a sample) and no other directories, display (and operat on) the media instead of the directory
     1. Implement help system
 1. Recognize media files
     1. Create a database / cache of media
-        1. Retain information from web
+        1. Retain information from web and the time of retrieval
         1. Retain media information (duration, size, codec, audio tracks, subtitles etc.)
         1. Retain information on usage:
         1. When it was added to database
@@ -20,7 +20,7 @@
         1. Last trailer request time and its URL
         1. Last info request time
         1. Subtitles and time obtained or found
-        1. Obtain information and subtitles for listed files from network in the background
+        1. Obtain information and subtitles for listed files from network in the background as soon as they are listed
 1. New or improved functionality
     1. Play whole directory
     1. When operating (e.g. info, trailer, play) on a directory, 
