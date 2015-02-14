@@ -46,6 +46,9 @@
     1. Implement libmpv
     1. Implement mplayer2
     1. Implement vlc
+1. Implement multi-user functionality
+    1. Implement credential store and authentication
+    1. Implement privilege system
 
 # Issues
 1. Rotten tomato now doesn't always match the right film. 
