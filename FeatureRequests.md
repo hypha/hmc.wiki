@@ -36,7 +36,12 @@
     1. Default sort order
     1. Network proxy
     1. Preferred language
-    1. Subtitles
+    1. Subtitle settings
+        1. Default on/off
+        1. Size
+        1. Default language
+        1. Default location for retrieved subtitles (file location / separate location)
+    1. Playback settings
 1. Abstract away the player specifics
     1. Implement libmpv
     1. Implement mplayer2
